@@ -15,3 +15,4 @@ java -jar Parser-Core-${version}-jar-with-dependencies.jar --type url --url ${ur
 ```
 java -jar Parser-Core-${version}-jar-with-dependencies.jar --type file --file ${url} --out ${out}
 ```
+
