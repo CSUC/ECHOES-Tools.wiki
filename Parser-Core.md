@@ -1,3 +1,22 @@
+Transparently map ECHOES entities to MongoDB documents and back.
+
+* [Maven Dependencies](#mavendependencies)
+* [Command line](#command-line)
+     * [OAI](#oai)
+     * [URL](#url)
+     * [FILE](#file)
+
+## Maven Dependencies
+```xml
+<dependency>
+   <groupId>org.csuc</groupId>
+   <artifactId>Parser-Core</artifactId>
+   <version>${VERSION}</version>
+</dependency>
+```
+
+# Command line
+
 ## OAI
 
 ```
