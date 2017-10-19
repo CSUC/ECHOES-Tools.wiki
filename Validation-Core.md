@@ -1,1 +1,1 @@
-Validation of objects through jibx **corelib-edm-definitions** external 'http://www.europeana.eu/schemas/edm/EDM.xsd'
+Validation of objects through jibx **corelib-edm-definitions** external http://www.europeana.eu/schemas/edm/EDM.xsd
