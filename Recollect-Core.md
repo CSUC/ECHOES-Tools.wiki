@@ -1,4 +1,5 @@
 * [Maven Dependencies](#mavendependencies)
+* [OAIClient](#oaiclient)
 * [Command line](#command-line)
     * [ListRecords](#listrecords)
     * [Identify](#identify)
@@ -15,7 +16,7 @@
    <version>${VERSION}</version>
 </dependency>
 ```
-**OAIClient**
+## OAIClient
 ```java
 OAIClient oaiClient = new HttpOAIClient(host);         	
 Recollect recollect = new Recollect(oaiClient);
