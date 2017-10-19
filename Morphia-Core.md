@@ -1,0 +1,1 @@
+Transparently map ECHOES entities to MongoDB documents and back.
