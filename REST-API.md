@@ -62,20 +62,20 @@ curl -X GET \
 **Example Response:**
 ```
 [
-{
-"id": [email],
-"uuid": [uuid],
-"password": [password],
-"digest": [MessageDigest],
-"role": [Role.Type]
-},
-{
-"id": [email],
-"uuid": [uuid],
-"password": [password],
-"digest": [MessageDigest],
-"role": [Role.Type]
-}
+    {
+        "id": [uuid],
+        "email": [email],
+        "password": [password],
+        "digest": [MessageDigest],
+        "role": [Role.Type]
+    },
+    {
+        "id": [uuid],
+        "email": [email],
+        "password": [password],
+        "digest": [MessageDigest],
+        "role": [Role.Type]
+    }
 ]
 ```
 
@@ -89,10 +89,10 @@ curl -X GET \
 **Example Response:**
 ```
 {
-"id": [email],
-"uuid": "1d6c8bb6-eb91-49d7-bcc2-991965e98225",
-"password": [password],
-"digest": [MessageDigest],
-"role": [Role.Type]
+    "id": [email],
+    "uuid": "1d6c8bb6-eb91-49d7-bcc2-991965e98225",
+    "password": [password],
+    "digest": [MessageDigest],
+    "role": [Role.Type]
 }
 ```
