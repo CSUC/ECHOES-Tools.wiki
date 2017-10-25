@@ -1,4 +1,6 @@
 REST-API
+* [Authentication](#authentication)
+* [User](#user)
 
 # Authentication
 | Method  | Endpoint  | Description  | Role |
