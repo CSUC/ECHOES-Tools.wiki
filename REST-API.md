@@ -35,11 +35,11 @@ curl -X GET \
 
 ```
 {
-"id": [email],
-"uuid": [uuid],
-"password": [password],
-"digest": [MessageDigest],
-"role": [Role.Type]
+    "id": [email],
+    "uuid": [uuid],
+    "password": [password],
+    "digest": [MessageDigest],
+    "role": [Role.Type]
 }
 ```
 
