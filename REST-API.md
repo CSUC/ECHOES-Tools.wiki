@@ -50,3 +50,31 @@ curl -X GET \
 | GET  | /user/{id}  | | **Admin, User** |
 | POST  | /user  | | **Admin** | 
 | DELETE  | /user  | | **Admin** | 
+
+
+**Example Request:**
+
+```
+curl -X GET \
+  http://[host]/v1/user/ \
+  -H 'authorization: Bearer [token]'
+```
+**Example Response:**
+```
+[
+{
+"id": [uuid],
+"email": [email],
+"password": [password],
+"digest": [MessageDigest],
+"role": [Role.Type]
+},
+{
+"id": [uuid],
+"email": [email],
+"password": [password],
+"digest": [MessageDigest],
+"role": [Role.Type]
+}
+]
+```
