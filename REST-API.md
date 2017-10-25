@@ -35,8 +35,8 @@ curl -X GET \
 
 ```
 {
-"id": [uuid],
-"email": [email],
+"id": [email],
+"uuid": [uuid],
 "password": [password],
 "digest": [MessageDigest],
 "role": [Role.Type]
@@ -63,18 +63,36 @@ curl -X GET \
 ```
 [
 {
-"id": [uuid],
-"email": [email],
+"id": [email],
+"uuid": [uuid],
 "password": [password],
 "digest": [MessageDigest],
 "role": [Role.Type]
 },
 {
-"id": [uuid],
-"email": [email],
+"id": [email],
+"uuid": [uuid],
 "password": [password],
 "digest": [MessageDigest],
 "role": [Role.Type]
 }
 ]
+```
+
+**Example Request:**
+```
+curl -X GET \
+  http://[host]/v1/user/1d6c8bb6-eb91-49d7-bcc2-991965e98225 \
+  -H 'authorization: Bearer [token]'
+```
+
+**Example Response:**
+```
+{
+"id": [email],
+"uuid": "1d6c8bb6-eb91-49d7-bcc2-991965e98225",
+"password": [password],
+"digest": [MessageDigest],
+"role": [Role.Type]
+}
 ```
