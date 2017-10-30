@@ -5,8 +5,8 @@ REST-API
 # Authentication
 | Method  | Endpoint  | Description  | Secured | Consumes | Produces |
 |-------------|-------------|-------------|-------------|-------------|-------------|
-| *GET*  | /authentication  | Return User if authenticate else **HTTP 401 UNAUTHORIZED** | **Admin, User** | | application/json |
-| *POST*  | /authentication  | Login to the REST API using a JAX-RS 2.0 (Jersey, RESTEasy and Apache CXF). It returns a token, that can be used for future requests. <br> Invalid token will result in **HTTP 401 UNAUTHORIZED**  | | application/json (Credentials class) | application/json |
+| **GET**  | /authentication  | Return User if authenticate else **HTTP 401 UNAUTHORIZED** | **Admin, User** | | application/json |
+| **POST**  | /authentication  | Login to the REST API using a JAX-RS 2.0 (Jersey, RESTEasy and Apache CXF). It returns a token, that can be used for future requests. <br> Invalid token will result in **HTTP 401 UNAUTHORIZED**  | | application/json (Credentials class) | application/json |
 
 **Example Request:**
 
@@ -23,7 +23,10 @@ curl -X POST
 
 **Example Response:**
 ``` 
-Authorization: Bearer <token>
+{
+    "token_access": <token_access>,
+    "token_type": <token_type>
+}
 ```
 
 **Example Request:**
@@ -31,7 +34,7 @@ Authorization: Bearer <token>
 ```
 curl -X GET \
   http://[host]/v1/authentication \
-  -H 'authorization: Bearer [token]'
+  -H 'authorization: [token_type] [token_access]'
 ```
 **Example Response:**
 
@@ -48,11 +51,11 @@ curl -X GET \
 # User
 | Method  | Endpoint  | Description  | Secured | Consumes | Produces |
 |-------------|-------------|-------------|-------------|-------------|-------------|
-| *GET*  | /user  |  | **Admin** |-------------| application/json |
-| *GET*  | /user/{id}  | | **Admin, User** | | application/json |
-| *POST*  | /user  | | **Admin, User** | application/json (User class) | application/json |
-| *PUT*  | /user  | | **Admin** | application/json (User class) | application/json |
-| *DELETE*  | /user  | | **Admin** | application/json (User class) | application/json |
+| **GET**  | /user  |  | **Admin** |-------------| application/json |
+| **GET**  | /user/{id}  | | **Admin, User** | | application/json |
+| **POST**  | /user  | | **Admin, User** | application/json (User class) | application/json |
+| **PUT**  | /user  | | **Admin** | application/json (User class) | application/json |
+| **DELETE**  | /user  | | **Admin** | application/json (User class) | application/json |
 
 
 **Example Request:**
@@ -60,7 +63,7 @@ curl -X GET \
 ```
 curl -X GET \
   http://[host]/v1/user/ \
-  -H 'authorization: Bearer [token]'
+  -H 'authorization: [token_type] [token_access]'
 ```
 **Example Response:**
 ```
@@ -86,7 +89,7 @@ curl -X GET \
 ```
 curl -X GET \
   http://[host]/v1/user/1d6c8bb6-eb91-49d7-bcc2-991965e98225 \
-  -H 'authorization: Bearer [token]'
+  -H 'authorization: [token_type] [token_access]'
 ```
 
 **Example Response:**
