@@ -50,7 +50,8 @@ curl -X GET \
 |-------------|-------------|-------------|-------------|-------------|-------------|
 | GET  | /user  |  | **Admin** |-------------| application/json |
 | GET  | /user/{id}  | | **Admin, User** | | application/json |
-| POST  | /user  | | **Admin** | application/json (User class) | application/json |
+| POST  | /user  | | **Admin, User** | application/json (User class) | application/json |
+| PUT  | /user  | | **Admin** | application/json (User class) | application/json |
 | DELETE  | /user  | | **Admin** | application/json (User class) | application/json |
 
 
