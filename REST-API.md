@@ -5,8 +5,8 @@ REST-API
 # Authentication
 | Method  | Endpoint  | Description  | Secured | Consumes | Produces |
 |-------------|-------------|-------------|-------------|-------------|-------------|
-| GET  | /authentication  | Return User if authenticate else **HTTP 401 UNAUTHORIZED** | **Admin, User** | application/json (Credentials class) | application/json |
-| POST  | /authentication  | Login to the REST API using a JAX-RS 2.0 (Jersey, RESTEasy and Apache CXF). It returns a token, that can be used for future requests. <br> Invalid token will result in **HTTP 401 UNAUTHORIZED**  | | ||
+| GET  | /authentication  | Return User if authenticate else **HTTP 401 UNAUTHORIZED** | **Admin, User** | |  |
+| POST  | /authentication  | Login to the REST API using a JAX-RS 2.0 (Jersey, RESTEasy and Apache CXF). It returns a token, that can be used for future requests. <br> Invalid token will result in **HTTP 401 UNAUTHORIZED**  | | application/json (Credentials class) | application/json |
 
 **Example Request:**
 
