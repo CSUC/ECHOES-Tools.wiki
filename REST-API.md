@@ -46,12 +46,12 @@ curl -X GET \
 ```
 
 # User
-| Method  | Endpoint  | Description  | Role | 
-|-------------|-------------|-------------|-------------| 
-| GET  | /user  |  | **Admin** |
-| GET  | /user/{id}  | | **Admin, User** |
-| POST  | /user  | | **Admin** | 
-| DELETE  | /user  | | **Admin** | 
+| Method  | Endpoint  | Description  | Secured | Consumes | Produces |
+|-------------|-------------|-------------|-------------|-------------|-------------|
+| GET  | /user  |  | **Admin** |-------------| application/json |
+| GET  | /user/{id}  | | **Admin, User** | | application/json |
+| POST  | /user  | | **Admin** | application/json (User class) | application/json |
+| DELETE  | /user  | | **Admin** | application/json (User class) | application/json |
 
 
 **Example Request:**
