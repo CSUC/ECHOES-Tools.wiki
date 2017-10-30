@@ -44,7 +44,8 @@ curl -X GET \
     "uuid": [uuid],
     "password": [password],
     "digest": [MessageDigest],
-    "role": [Role.Type]
+    "role": [Role.Type],
+    "token": [token_access]
 }
 ```
 
@@ -73,14 +74,16 @@ curl -X GET \
         "email": [email],
         "password": [password],
         "digest": [MessageDigest],
-        "role": [Role.Type]
+        "role": [Role.Type],
+        "token": [token_access]
     },
     {
         "id": [uuid],
         "email": [email],
         "password": [password],
         "digest": [MessageDigest],
-        "role": [Role.Type]
+        "role": [Role.Type],
+        "token": [token_access]
     }
 ]
 ```
@@ -99,6 +102,7 @@ curl -X GET \
     "uuid": "1d6c8bb6-eb91-49d7-bcc2-991965e98225",
     "password": [password],
     "digest": [MessageDigest],
-    "role": [Role.Type]
+    "role": [Role.Type],
+    "token": [token_access]
 }
 ```
