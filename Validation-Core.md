@@ -15,5 +15,5 @@ Validation of objects through jibx **corelib-edm-definitions** external http://w
 # Command line
 
 ```
-java -jar Validation-Core-jar-with-dependencies.jar --file ${file}
+java -jar Validation-Core-jar-with-dependencies.jar --file ${file} --sch ${sch_file}
 ```
