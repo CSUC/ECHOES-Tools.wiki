@@ -24,7 +24,9 @@ curl -X POST
 **Example Response:**
 ``` 
 {
-    "token_access": <token_access>,
+    "access_token": <access_token>,
+    "expire_in": <expire_in>,
+    "issued_at": <issued_at>,
     "token_type": <token_type>
 }
 ```
@@ -44,8 +46,7 @@ curl -X GET \
     "uuid": [uuid],
     "password": [password],
     "digest": [MessageDigest],
-    "role": [Role.Type],
-    "token": [token_access]
+    "role": [Role.Type]
 }
 ```
 
@@ -74,16 +75,14 @@ curl -X GET \
         "email": [email],
         "password": [password],
         "digest": [MessageDigest],
-        "role": [Role.Type],
-        "token": [token_access]
+        "role": [Role.Type]
     },
     {
         "id": [uuid],
         "email": [email],
         "password": [password],
         "digest": [MessageDigest],
-        "role": [Role.Type],
-        "token": [token_access]
+        "role": [Role.Type]
     }
 ]
 ```
@@ -102,7 +101,6 @@ curl -X GET \
     "uuid": "1d6c8bb6-eb91-49d7-bcc2-991965e98225",
     "password": [password],
     "digest": [MessageDigest],
-    "role": [Role.Type],
-    "token": [token_access]
+    "role": [Role.Type]
 }
 ```
