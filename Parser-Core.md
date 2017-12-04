@@ -40,8 +40,11 @@ factory.execute(new URL("https://webservices.picturae.com/a2a/20a181d4-c896-489f
 factory.XML(System.out);
 
 ```
-<details>
- <summary>input</summary>
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
@@ -11775,12 +11778,7 @@ factory.XML(System.out);
   </ListRecords>
 </OAI-PMH>
 ```
+
+</p>
 </details>
-
-
-
-# Command line
-```
-java -jar Parser-Core-${version}-jar-with-dependencies.jar --type [oai, url, file] --method [sax, dom4j, dom, stax, xom, xslt] --input [input] --out [out] --format [xml or json]
-
-
+       
