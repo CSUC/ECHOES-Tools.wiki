@@ -2,7 +2,9 @@ Transparently map ECHOES entities to MongoDB documents and back.
 
 * [Maven Dependencies](#mavendependencies)
 * [Type](#type)
+* [Example](#example)
 * [Command line](#command-line)
+
     
 
 ## Maven Dependencies
@@ -38,10 +40,13 @@ factory.JOSN(OutputStream)
 Parser factory = FactoryParser.createFactory(new ParserURL(new Dom4j()));
 factory.execute(new URL("https://webservices.picturae.com/a2a/20a181d4-c896-489f-9d16-20a3b7306b15?verb=ListRecords&metadataPrefix=a2a");
 factory.XML(System.out);
-
 ```
-<details><summary>input</summary>
-<p>
+
+## Example
+### Input
+<details>
+ <summary>input</summary>
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
@@ -154,5 +159,101 @@ factory.XML(System.out);
   </GetRecord>
 </OAI-PMH>
 ```
-</p>
 </details>
+### Result
+<details>
+ <summary>result</summary>
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<result>
+    <node_result>
+        <node name="Day" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day"/>
+        <node name="SourceReference" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference"/>
+        <node name="PersonNameLastName" count="348" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName"/>
+        <node name="ListRecords" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']"/>
+        <node name="Month" count="9" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month"/>
+        <node name="Folio" count="14" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio"/>
+        <node name="PersonNamePatronym" count="101" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePatronym"/>
+        <node name="EventDate" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate"/>
+        <node name="Day" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day"/>
+        <node name="@metadataPrefix" count="1" path="/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"/>
+        <node name="Scan" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan"/>
+        <node name="BirthDate" count="9" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate"/>
+        <node name="@eid" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"/>
+        <node name="SourcePlace" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace"/>
+        <node name="Value" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value"/>
+        <node name="PersonNameFirstName" count="466" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName"/>
+        <node name="Archive" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive"/>
+        <node name="Value" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value"/>
+        <node name="Place" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventPlace/a2a:Place"/>
+        <node name="A2A" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A"/>
+        <node name="header" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']"/>
+        <node name="@verb" count="1" path="/*[name()='OAI-PMH']/*[name()='request']/@verb"/>
+        <node name="SourceRemark" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark"/>
+        <node name="UriPreview" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview"/>
+        <node name="PersonNamePrefixLastName" count="123" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName"/>
+        <node name="ReligionLiteral" count="4" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventReligion/a2a:ReligionLiteral"/>
+        <node name="EventPlace" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventPlace"/>
+        <node name="Year" count="9" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year"/>
+        <node name="responseDate" count="1" path="/*[name()='OAI-PMH']/*[name()='responseDate']"/>
+        <node name="Year" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year"/>
+        <node name="PersonName" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName"/>
+        <node name="Month" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month"/>
+        <node name="Book" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book"/>
+        <node name="Source" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source"/>
+        <node name="Place" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place"/>
+        <node name="OrderSequenceNumber" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber"/>
+        <node name="EventType" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType"/>
+        <node name="Day" count="9" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day"/>
+        <node name="To" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To"/>
+        <node name="@Version" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"/>
+        <node name="InstitutionName" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName"/>
+        <node name="metadata" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']"/>
+        <node name="Collection" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection"/>
+        <node name="SourceLastChangeDate" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate"/>
+        <node name="@completeListSize" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"/>
+        <node name="resumptionToken" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']"/>
+        <node name="RegistryNumber" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber"/>
+        <node name="Uri" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri"/>
+        <node name="@pid" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"/>
+        <node name="EventReligion" count="4" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventReligion"/>
+        <node name="datestamp" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']"/>
+        <node name="SourceAvailableScans" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans"/>
+        <node name="@Key" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"/>
+        <node name="Person" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person"/>
+        <node name="RecordGUID" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID"/>
+        <node name="SourceDate" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate"/>
+        <node name="Month" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month"/>
+        <node name="RelationEP" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP"/>
+        <node name="SourceDigitalOriginal" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal"/>
+        <node name="PersonRemark" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark"/>
+        <node name="@cursor" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"/>
+        <node name="PersonKeyRef" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef"/>
+        <node name="SourceIndexDate" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate"/>
+        <node name="@Key" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"/>
+        <node name="RelationType" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType"/>
+        <node name="UriViewer" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer"/>
+        <node name="request" count="1" path="/*[name()='OAI-PMH']/*[name()='request']"/>
+        <node name="Gender" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender"/>
+        <node name="Event" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event"/>
+        <node name="From" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From"/>
+        <node name="Year" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year"/>
+        <node name="Place" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place"/>
+        <node name="record" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']"/>
+        <node name="identifier" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']"/>
+        <node name="SourceType" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType"/>
+        <node name="EventKeyRef" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef"/>
+    </node_result>
+    <namespace_result>
+        <namespaces uri="http://Mindbus.nl/A2A" prefix="a2a"/>
+        <namespaces uri="http://www.openarchives.org/OAI/2.0/" prefix="ns1"/>
+    </namespace_result>
+</result>
+```
+</details>
+
+## Command line
+```
+java -jar Parser-Core-{version}.jar --type [oai, url, file] --method [sax, dom4j, dom, stax, xom, xslt] --input [input] --out [out] --format [xml or json]
+```
