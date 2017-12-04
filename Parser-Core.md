@@ -40,7 +40,7 @@ factory.execute(new URL("https://webservices.picturae.com/a2a/20a181d4-c896-489f
 factory.XML(System.out);
 
 ```
-<details><summary>CLICK ME</summary>
+<details><summary>input</summary>
 <p>
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
