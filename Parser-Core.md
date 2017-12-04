@@ -160,7 +160,9 @@ factory.XML(System.out);
 </OAI-PMH>
 ```
 </details>
+
 ### Result
+
 <details>
  <summary>result</summary>
 
