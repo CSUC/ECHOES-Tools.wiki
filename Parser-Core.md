@@ -24,8 +24,6 @@ Transparently map ECHOES entities to MongoDB documents and back.
 * sax
 * dom4j
 * dom
-* stax
-* xom
 * xslt
 
 ```java
