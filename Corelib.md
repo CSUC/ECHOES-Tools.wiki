@@ -1,1 +1,1 @@
-corelib
+The [CoreLib](https://github.com/europeana/corelib) repository contains the libraries that provide the underlying functionality (i.e. search and ingestion) for both the Europeana Portal (deprecated) and API.
