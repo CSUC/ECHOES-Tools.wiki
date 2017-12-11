@@ -14,7 +14,7 @@ Instance object
 ```java
 JaxbMarshal(Object object, Class<?> classType);
 ```
-Options
+Methods
 
 ```java
 marshaller(OutputStream stream);
@@ -36,7 +36,7 @@ JaxbUnmarshal(SAXSource saxSource, Class[] classType)
 JaxbUnmarshal(XMLStreamReader xmlStreamReader, Class[] classType)
 JaxbUnmarshal(XMLEventReader xmlEventReader, Class[] classType)
 ```
-Options
+Methods
 ```java
 getObject()     // return data unmarshalling
 isValidating()  // return boolean. Validate schema
