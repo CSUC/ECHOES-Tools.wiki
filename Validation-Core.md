@@ -15,5 +15,9 @@ Validation of objects through jibx **corelib-edm-definitions** external http://w
 # Command line
 
 ```
-java -jar Validation-Core-jar-with-dependencies.jar --file ${file} --sch ${sch_file}
+Usage: 
+ -c (--charset) [UTF-8, ISO_8859_1, US_ASCII, UTF_16, UTF_16BE, UTF_16LE] : charset
+ -i (--input) <Path>                                                      : file or folder input
+ -s (--schematron) <Path>                                                 : schmematron
+ -t (--threads) <int>                                                     : threads
 ```
