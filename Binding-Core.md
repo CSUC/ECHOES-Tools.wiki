@@ -1,1 +1,1 @@
-Binding-Core
+XML Marshaling and Unmarshaling jaxb and jibx objects
