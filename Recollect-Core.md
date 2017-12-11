@@ -38,7 +38,7 @@ VerbInterface example = new VerbInterface() {
 		
 		@Override
 		public void ListIdentifiers(String metadataPrefix, String from, String until, String granularity, String set)
-				throws Exception {
+		recollect.listRecords(listRecordsParameters, new Class[]{OAIPMHtype.class, A2AType.class, OaiDcType.class})		throws Exception {
 			
 		}
 		
@@ -69,10 +69,9 @@ public void ListRecords(String metadataPrefix, String from, String until, String
 			listRecordsParameters.withFrom(dateProvider.parse(from, Granularity.fromRepresentation(granularity)));
 			listRecordsParameters.withUntil(dateProvider.parse(until, Granularity.fromRepresentation(granularity)));
 
-			Iterator<RecordType> records = recollect.listRecords(listRecordsParameters);
-
-			DownloadListRecordData downloadData = new DownloadListRecordData(pathWithSetSpec);
-			downloadData.executeWithNode(records);
+                        recollect.listRecords(listRecordsParameters).forEach(record->{
+                               //Download
+                        });
 }
 ```
 
