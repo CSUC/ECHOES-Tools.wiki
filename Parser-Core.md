@@ -255,5 +255,10 @@ factory.XML(System.out);
 
 ## Command line
 ```
-java -jar Parser-Core-{version}.jar --type [oai, url, file] --method [sax, dom4j, dom, xslt] --input [input] --out [out] --format [xml or json]
+Usage: 
+ -f (--format) [xml | json]               : format out (default: xml)
+ -i (--input) VAL                         : file, oai or url input
+ -m (--method) [sax | dom4j | dom | xslt] : choice method
+ -o (--out) PATH                          : out
+ -t (--type) [oai | url | file]           : choice type
 ```
