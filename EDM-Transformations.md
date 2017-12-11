@@ -3,8 +3,10 @@ EDM Transformations
 * [DC](#dc)
 * [MEMORIX](#memorix)
 * [EAD](#ead)
+* [XSLT](#xslt)
 
 ## A2A
 ## DC
 ## MEMORIX
 ## EAD
+## XSLT
