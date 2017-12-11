@@ -18,6 +18,7 @@ Validation of objects through jibx **corelib-edm-definitions** external http://w
 Usage: 
  -c (--charset) [UTF-8, ISO_8859_1, US_ASCII, UTF_16, UTF_16BE, UTF_16LE] : charset
  -i (--input) <Path>                                                      : file or folder input
+ -o (--output) <Path>                                                     : output
  -s (--schematron) <Path>                                                 : schmematron
  -t (--threads) <int>                                                     : threads
 ```
