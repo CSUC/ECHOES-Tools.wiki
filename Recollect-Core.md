@@ -1,13 +1,7 @@
 * [Maven Dependencies](#mavendependencies)
 * [OAIClient](#oaiclient)
 * [Command line](#command-line)
-    * [ListRecords](#listrecords)
-    * [Identify](#identify)
-    * [ListMetadataFormats](#listmetadataformats)
-    * [ListSets](#listsets)
-    * [GetRecord](#getrecord)
-    * [ListIdentifiers](#listidentifiers)
-
+    
 ## Maven Dependencies
 ```xml
 <dependency>
@@ -83,39 +77,18 @@ public void ListRecords(String metadataPrefix, String from, String until, String
 ```
 
 # Command line
-
-## ListRecords
-
 ```
-java -jar Recollect-${version}-jar-with-dependencies.jar --host ${host} --verb ListRecords --metadataPrefix ${prefix} --edmType ${type} --provider ${provider}
-```
-
-## Identify
-
-```
-java -jar Recollect-${version}-jar-with-dependencies.jar --host ${host} --verb Identify
-```
-
-## ListMetadataFormats
-
-```
-java -jar Recollect-${version}-jar-with-dependencies.jar --host ${host} --verb ListMetadataFormats
-```
-
-## ListSets
-
-```
-java -jar Recollect-${version}-jar-with-dependencies.jar --host ${host} --verb ListSets
-```
-
-## GetRecord
-
-```
-java -jar Recollect-jar-with-dependencies.jar --host ${host}--verb GetRecord --identifier ${identifier} --metadataPrefix ${prefix} --edmType ${type} --provider ${provider}
-```
-
-## ListIdentifiers
-
-```
-java -jar Recollect-jar-with-dependencies.jar --host ${host}--verb ListIdentifiers --metadataPrefix ${prefix}
+Usage: 
+ --host VAL                                                                                                : host
+ -f (--from) VAL                                                                                           : from 
+ -g (--granularity) VAL                                                                                    : granularity
+ -i (--identifier) VAL                                                                                     : identifier 
+ -m (--metadataPrefix) VAL                                                                                 : metadataPrefix 
+ -o (--out) PATH                                                                                           : out
+ -r (--resumptionToken) VAL                                                                                : resumptionToken
+ -s (--set) VAL                                                                                            : set 
+ -u (--until) VAL                                                                                          : until 
+ -v (--verb) [IDENTIFY | LIST_METADATA_FORMATS | LIST_SETS | GET_RECORD | LIST_IDENTIFIERS | LIST_RECORDS] : verb 
+ -x (--xslt) PATH                                                                                          : xslt
+[Arguments] {edmType | provider | rights | language | dataProvider ... }
 ```
