@@ -1,6 +1,6 @@
 EDM Transformations
 
-Tots els esquemes implementen la interfície EDM
+All the schemas implement the EDM interface:
 
 ```java
 public interface EDM {
