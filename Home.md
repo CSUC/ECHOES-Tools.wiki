@@ -9,3 +9,4 @@ Welcome to the ECHOES-Tools wiki!
 * [Binding-Core](../wiki/Binding-Core)
 * [Corelib](../wiki/Corelib)
 * [YASGUI](../wiki/YASGUI)
+* [loadBlazegraph](../wiki/loadBlazegraph)
