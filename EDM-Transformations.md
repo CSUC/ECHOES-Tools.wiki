@@ -17,10 +17,6 @@ public interface EDM {
 	void modify(RDF rdf);
 }
 ``` 
-## Flowchart
-
-![Flowchart](https://i.imgur.com/iUZOBaW.png)
-
 * [A2A](#a2a)
 * [DC](#dc)
 * [MEMORIX](#memorix)
