@@ -19,7 +19,7 @@ public interface EDM {
 ``` 
 ## Flowchart
 
-![Flowchart](https://i.imgur.com/UGAYulx.png)
+![Flowchart](https://i.imgur.com/iUZOBaW.png)
 
 * [A2A](#a2a)
 * [DC](#dc)
