@@ -15,7 +15,7 @@
 OAIClient oaiClient = new HttpOAIClient(host);         	
 Recollect recollect = new Recollect(oaiClient);
 ```
-La classe **Recollect** conté els handlers dels verbs. Només fa falta passar-li el llistat de paràmetres idoni per cada cas. Per això s'ha creat la interfície *VerbInterface* per implementar aquests handlers. Aquests són de tipus **Iterator**. S'ha reescrit el mètode **hasNext** perquè de forma recursiva es cridi fins que arribi al final de la iteració del OAI.   
+The **Recollect** class contains the verb handlers. Only the list of suitable parameters are needed as input. Due to it, the *VerbInterface* interface has been created to implement these handlers. These objects are of type **Iterator**. The method **hasNext** has been rewritten so that it is recursively called until the end of the OAI iteration.
 
 ```java
 VerbInterface example = new VerbInterface() {
@@ -53,7 +53,7 @@ VerbInterface example = new VerbInterface() {
 		}
 	};
 ```
-Com podria ser la implementació de *ListRecords*:
+Like the implementation of *ListRecords*:
 
 ```java
 @Override
