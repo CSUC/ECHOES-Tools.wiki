@@ -10,3 +10,4 @@ Welcome to the ECHOES-Tools wiki!
 * [Corelib](../wiki/Corelib)
 * [YASGUI](../wiki/YASGUI)
 * [loadBlazegraph](../wiki/loadBlazegraph)
+* [europeana-parent-pom](../wiki/europeana-parent-pom)
