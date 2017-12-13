@@ -1,7 +1,6 @@
 Transparently map ECHOES entities to MongoDB documents and back.
 
 * [Maven Dependencies](#mavendependencies)
-* [Command line](#command-line)
 
 
 ## Maven Dependencies
@@ -12,7 +11,3 @@ Transparently map ECHOES entities to MongoDB documents and back.
    <version>${VERSION}</version>
 </dependency>
 ```
-
-# Command line
-
- 
