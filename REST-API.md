@@ -1,106 +1,48 @@
 REST-API
 * [Authentication](#authentication)
-* [User](#user)
+* [Parser](#parser)
+* [Recollect](#recollect)
 
 # Authentication
-| Method  | Endpoint  | Description  | Secured | Consumes | Produces |
-|-------------|-------------|-------------|-------------|-------------|-------------|
-| **GET**  | /authentication  | Return User if authenticate else **HTTP 401 UNAUTHORIZED** | **Admin, User** | | application/json |
-| **POST**  | /authentication  | Login to the REST API using a JAX-RS 2.0 (Jersey, RESTEasy and Apache CXF). It returns a token, that can be used for future requests. <br> Invalid token will result in **HTTP 401 UNAUTHORIZED**  | | application/json (Credentials class) | application/json |
-
-**Example Request: (POST authentication)**
-
-``` 
-curl -X POST 
-  http://[host]/v1/authentication \
-  -H 'accept: application/json' \
-  -H 'content-type: application/json' \
-  -d '{
-  "username": [username],
-  "password": [password]
-}'
+https://auth0.com/docs/api/authentication
+```
+{token_type} {token_value}
 ```
 
-**Example Response:**
-``` 
-{
-    "access_token": <access_token>,
-    "expire_in": <expire_in>,
-    "issued_at": <issued_at>,
-    "token_type": <token_type>
-}
-```
+# Parser
+|    Header     |           keyword          |               info                  |
+|---------------|----------------------------|-------------------------------------|
+| Content-Type  | application/json           |  Request Body Responses Media Types | 
+|   Accept      | application/json           | Responses Media Types               |
+| Authorization | {token_type} {token_value} |              Authentication         |
 
-**Example Request: (GET authentication)**
+| Method  | Endpoint  | Query Params | Description  | Secured | Consumes | Produces |
+|-------------|-------------|----|--------|-------------|-------------|-------------|
+| **GET**  | /parser/user/{user}  | pagesize, page |  | **token** | | application/json |
+| **GET**  | /parser/user/{user}/id/{id}  | | | **token** | | application/json |
+| **POST**  | /parser/create  | | | **token** | application/json (Parser Request class) | application/json |
+| **DELETE**  | /parser/user/{user}/id/{id}/delete  | | | **token** || application/json |
+| **GET**  | /parser/user/{user}/id/{id}/download  | |  | **token** |  | application/json |
+| **GET**  | /parser/user/{user}/id/{id}/error  | |  | **token** |  | application/json |
+| **GET**  | /parser//user/{user}/format/{format}  | pagesize, page | | **token** |  | application/json |
+| **GET**  | /parser/user/{user}/method/{method}  | pagesize, page | | **token** |  | application/json |
+| **GET**  | /parser/user/{user}/status/{status}  | pagesize, page | | **token** |  | application/json |
+| **GET**  | /parser/user/{user}/status/aggregation  | | | **token** |  | application/json |
+| **GET**  | /parser/user/{user}/type/{type}  | pagesize, page | | **token** |  | application/json |
 
-```
-curl -X GET \
-  http://[host]/v1/authentication \
-  -H 'authorization: [token_type] [token_access]'
-```
-**Example Response:**
+# Recollect
+|    Header     |           keyword          |               info                  |
+|---------------|----------------------------|-------------------------------------|
+| Content-Type  | application/json           |  Request Body Responses Media Types | 
+|   Accept      | application/json           | Responses Media Types               |
+| Authorization | {token_type} {token_value} |              Authentication         |
 
-```
-{
-    "id": [email],
-    "uuid": [uuid],
-    "password": [password],
-    "digest": [MessageDigest],
-    "role": [Role.Type]
-}
-```
-
-# User
-| Method  | Endpoint  | Description  | Secured | Consumes | Produces |
-|-------------|-------------|-------------|-------------|-------------|-------------|
-| **GET**  | /user  |  | **Admin** |-------------| application/json |
-| **GET**  | /user/{id}  | | **Admin, User** | | application/json |
-| **POST**  | /user  | | **Admin, User** | application/json (User class) | application/json |
-| **PUT**  | /user  | | **Admin** | application/json (User class) | application/json |
-| **DELETE**  | /user  | | **Admin** | application/json (User class) | application/json |
-
-
-**Example Request:**
-
-```
-curl -X GET \
-  http://[host]/v1/user/ \
-  -H 'authorization: [token_type] [token_access]'
-```
-**Example Response:**
-```
-[
-    {
-        "id": [uuid],
-        "email": [email],
-        "password": [password],
-        "digest": [MessageDigest],
-        "role": [Role.Type]
-    },
-    {
-        "id": [uuid],
-        "email": [email],
-        "password": [password],
-        "digest": [MessageDigest],
-        "role": [Role.Type]
-    }
-]
-```
-
-**Example Request:**
-```
-curl -X GET \
-  http://[host]/v1/user/1d6c8bb6-eb91-49d7-bcc2-991965e98225 \
-  -H 'authorization: [token_type] [token_access]'
-```
-
-**Example Response:**
-```
-{
-    "id": [email],
-    "uuid": "1d6c8bb6-eb91-49d7-bcc2-991965e98225",
-    "password": [password],
-    "digest": [MessageDigest],
-    "role": [Role.Type]
-}
-```
+| Method  | Endpoint  | Query Params | Description  | Secured | Consumes | Produces |
+|-------------|-------------|----|--------|-------------|-------------|-------------|
+| **GET**  | /recollect/user/{user}  | pagesize, page |  | **token** | | application/json |
+| **GET**  | /recollect/user/{user}/id/{id}  | | | **token** | | application/json |
+| **POST**  | /recollect/create  | | | **token** | application/json (Recollect Request class) | application/json |
+| **DELETE**  | /recollect/user/{user}/id/{id}/delete  | | | **token** || application/json |
+| **GET**  | /recollect/user/{user}/status/{status}  | pagesize, page | | **token** || application/json |
+| **GET**  | /recollect/user/{user}/status/aggregation  | | | **token** || application/json |
+| **POST**  | /recollect/user/{user}/id/{id}/zip  | | | **token** || application/json |
