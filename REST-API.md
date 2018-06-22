@@ -30,6 +30,19 @@ https://auth0.com/docs/api/authentication
 | **GET**  | /parser/user/{user}/status/aggregation  | | | **token** |  | application/json |
 | **GET**  | /parser/user/{user}/type/{type}  | pagesize, page | | **token** |  | application/json |
 
+## Parser Request class
+
+```
+{
+    String method,
+    String type,
+    String format,
+    String user,
+    String value
+
+}
+```
+
 # Recollect
 |    Header     |           keyword          |               info                  |
 |---------------|----------------------------|-------------------------------------|
@@ -46,3 +59,17 @@ https://auth0.com/docs/api/authentication
 | **GET**  | /recollect/user/{user}/status/{status}  | pagesize, page | | **token** || application/json |
 | **GET**  | /recollect/user/{user}/status/aggregation  | | | **token** || application/json |
 | **POST**  | /recollect/user/{user}/id/{id}/zip  | | | **token** || application/json |
+
+## Recollect Request class
+```
+{
+    String host,
+    String set,
+    String metadataPrefix,
+    String until,
+    String from,
+    String granularity,
+    JSONObject properties,
+    String user
+}
+```
