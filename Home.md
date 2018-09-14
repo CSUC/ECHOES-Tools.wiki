@@ -7,7 +7,7 @@ ECHOES-Tools are Java Tools that allow to generate EDM compliant items from diff
 * [EDM-Transformations](../wiki/EDM-Transformations)
 * [Metadata-Schema-Definitions](../wiki/Metadata-Schema-Definitions)
 * [Morphia-Core](../wiki/Morphia-Core)
-* [Parser-Core](../wiki/wiki/Parser-Core)
+* [Parser-Core](../wiki/Parser-Core)
 * [Recollect-Core](../wiki/Recollect-Core)
 * [REST-API](../wiki/REST-API)
 * [Validation-Core](../wiki/Validation-Core)
