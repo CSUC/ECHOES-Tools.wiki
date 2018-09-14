@@ -16,3 +16,4 @@ ECHOES-Tools are Java Tools that allow to generate EDM compliant items from diff
 * [YASGUI](../wiki/YASGUI)
 * [loadBlazegraph](../wiki/loadBlazegraph)
 * [europeana-parent-pom](../wiki/europeana-parent-pom)
+* [Blazegraph](../wiki/Blazegraph)
