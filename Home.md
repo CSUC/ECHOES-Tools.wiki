@@ -12,7 +12,7 @@ ECHOES-Tools are Java Tools that allow to generate EDM compliant items from diff
 
 * [Blazegraph](../wiki/Blazegraph)
 
-## YASGUI
+## Sparql GUI
 
 * [YASGUI](../wiki/YASGUI)
 
