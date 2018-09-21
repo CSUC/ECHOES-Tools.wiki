@@ -1,1 +1,1 @@
-The [Blazegraph](https://github.com/blazegraph) repository contains the database and documentation to perfom it.
+The [Blazegraph database](https://github.com/blazegraph/database) repository contains the database and documentation to perfom it.
