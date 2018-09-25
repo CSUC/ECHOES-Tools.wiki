@@ -4,9 +4,10 @@ ECHOES-Tools are Java Tools that allow to generate EDM compliant items from diff
 
 ## ECHOES-Tools
 
-* [Parser-Core](../wiki/Parser-Core)
-* [Recollect-Core](../wiki/Recollect-Core)
-* [Validation-Core](../wiki/Validation-Core)
+* [Parser](../wiki/Parser)
+* [Recollect](../wiki/Recollect)
+* [Validation](../wiki/Validation)
+* [Sparql-Loader](../wiki/Sparql-Loader)
 
 ## Database
 
