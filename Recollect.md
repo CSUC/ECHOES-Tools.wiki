@@ -1,4 +1,4 @@
-This module downloads and transforms structured metadata via OAI-PMH to EDM according to the schemes defined and implemented in the [Metadata Schema Definitions](../../wiki/Metadata-Schema-Definitions) and [EDM-Transformations](../../wiki/EDM-Transformations) modules respectively.
+This module downloads and transforms structured metadata via OAI-PMH to EDM according to the schemes defined and implemented in the [Metadata Schema Definitions](../wiki/Metadata-Schema-Definitions) and [EDM-Transformations](../wiki/EDM-Transformations) modules respectively.
 
 
 * [Maven Dependencies](#mavendependencies)
