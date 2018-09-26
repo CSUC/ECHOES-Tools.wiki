@@ -1,6 +1,4 @@
-EDM Transformations
-
-All the schemas implement the EDM interface:
+This module implements the methods necessary to transform the [source schema](../wiki/Metadata-Schema-Definitions) to EDM
 
 ```java
 public interface EDM {
