@@ -1,4 +1,4 @@
-Allows to ingest the EDM data into blazegraph.
+Allows to ingest the EDM data into [database](../wiki/Blazegraph).
 
 # Command line
 ```
