@@ -81,16 +81,17 @@ public void ListRecords(String metadataPrefix, String from, String until, String
 # Command line
 ```
 Usage: 
- --host VAL                                                                                                : host
- -f (--from) VAL                                                                                           : from 
- -g (--granularity) VAL                                                                                    : granularity
- -i (--identifier) VAL                                                                                     : identifier 
- -m (--metadataPrefix) VAL                                                                                 : metadataPrefix 
- -o (--out) PATH                                                                                           : out
- -r (--resumptionToken) VAL                                                                                : resumptionToken
- -s (--set) VAL                                                                                            : set 
- -u (--until) VAL                                                                                          : until 
- -v (--verb) [IDENTIFY | LIST_METADATA_FORMATS | LIST_SETS | GET_RECORD | LIST_IDENTIFIERS | LIST_RECORDS] : verb 
- -x (--xslt) PATH                                                                                          : xslt
-[Arguments] {edmType | provider | rights | language | dataProvider ... }
+ --format [RDFXML | NTRIPLES | TURTLE | JSONLD | RDFJSON | NQ | NQUADS | TRIG | RDFTHRIFT | TRIX | CSV | TSV] : format out (default: RDFXML)
+ --host VAL                                                                                                   : host
+ --schema [A2A | DC | MEMORIX | EAD]                                                                          : SCHEMA
+ -f (--from) VAL                                                                                              : from 
+ -g (--granularity) VAL                                                                                       : granularity
+ -i (--identifier) VAL                                                                                        : identifier 
+ -m (--metadataPrefix) VAL                                                                                    : metadataPrefix 
+ -o (--out) PATH                                                                                              : out
+ -r (--resumptionToken) VAL                                                                                   : resumptionToken
+ -s (--set) VAL                                                                                               : set 
+ -t (--threads) <int>                                                                                         : threads (default: 1)
+ -u (--until) VAL                                                                                             : until 
+ -v (--verb) [IDENTIFY | LIST_METADATA_FORMATS | LIST_SETS | GET_RECORD | LIST_IDENTIFIERS | LIST_RECORDS]    : verb
 ```
