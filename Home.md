@@ -9,7 +9,7 @@ The following image show used components and their relations:
 
 ## ECHOES-Tools
 
-* [Parser](../wiki/Parser)
+* [Analyse](../wiki/Analyse)
 * [Recollect](../wiki/Recollect)
 * [Validation](../wiki/Validation)
 * [Sparql-Loader](../wiki/Sparql-Loader)
