@@ -256,6 +256,10 @@ factory.XML(System.out);
 ## Command line
 ```
 Usage: 
+ --hdfs                                   : hdfs (default: false)
+ --hdfs-home VAL                          : hdfs-home (default: /user/hdfs/echoes)
+ --hdfs-uri VAL                           : hdfs-uri (default: hdfs://localhost:54310)
+ --hdfs-user VAL                          : hdfs-user (default: hdfs)
  -f (--format) [xml | json]               : format out (default: xml)
  -i (--input) VAL                         : file, oai or url input
  -m (--method) [sax | dom4j | dom | xslt] : choice method
