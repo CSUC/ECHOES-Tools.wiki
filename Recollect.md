@@ -82,16 +82,25 @@ public void ListRecords(String metadataPrefix, String from, String until, String
 ```
 Usage: 
  --format [RDFXML | NTRIPLES | TURTLE | JSONLD | RDFJSON | NQ | NQUADS | TRIG | RDFTHRIFT | TRIX | CSV | TSV] : format out (default: RDFXML)
+ --getRecord                                                                                                  : This verb is used to retrieve an individual metadata record from a repository (default: false)
+ --hdfs                                                                                                       : hdfs (default: false)
+ --hdfs-home VAL                                                                                              : hdfs-home (default: /user/hdfs/echoes)
+ --hdfs-uri VAL                                                                                               : hdfs-uri (default: hdfs://localhost:54310)
+ --hdfs-user VAL                                                                                              : hdfs-user (default: hdfs)
  --host VAL                                                                                                   : host
+ --identify                                                                                                   : This verb is used to retrieve information about a repository (default: false)
+ --listIdentifiers                                                                                            : This verb is an abbreviated form of ListRecords, retrieving only headers rather than records (default: false)
+ --listMetadataFormats                                                                                        : This verb is used to retrieve the metadata formats available from a repository (default: false)
+ --listRecords                                                                                                : This verb is used to harvest records from a repository (default: false)
+ --listSets                                                                                                   : This verb is used to retrieve the set structure of a repository (default: false)
  --schema [A2A | DC | MEMORIX | EAD]                                                                          : SCHEMA
  -f (--from) VAL                                                                                              : from 
  -g (--granularity) VAL                                                                                       : granularity
  -i (--identifier) VAL                                                                                        : identifier 
- -m (--metadataPrefix) VAL                                                                                    : metadataPrefix 
+ -m (--metadataPrefix) VAL                                                                                    : metadataPrefix
  -o (--out) PATH                                                                                              : out
  -r (--resumptionToken) VAL                                                                                   : resumptionToken
  -s (--set) VAL                                                                                               : set 
  -t (--threads) <int>                                                                                         : threads (default: 1)
- -u (--until) VAL                                                                                             : until 
- -v (--verb) [IDENTIFY | LIST_METADATA_FORMATS | LIST_SETS | GET_RECORD | LIST_IDENTIFIERS | LIST_RECORDS]    : verb
+ -u (--until) VAL                                                                                             : until
 ```
