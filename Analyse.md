@@ -11,7 +11,7 @@ This module analyzes the content of a source via OAI-PMH, URL or FILE through di
 ```xml
 <dependency>
    <groupId>org.csuc</groupId>
-   <artifactId>Parser-Core</artifactId>
+   <artifactId>analyse</artifactId>
    <version>${VERSION}</version>
 </dependency>
 ```
