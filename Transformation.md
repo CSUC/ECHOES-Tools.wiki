@@ -9,7 +9,7 @@ This module downloads and transforms structured metadata via OAI-PMH to EDM acco
 ```xml
 <dependency>
    <groupId>org.csuc</groupId>
-   <artifactId>Recollect-Core</artifactId>
+   <artifactId>transformation</artifactId>
    <version>${VERSION}</version>
 </dependency>
 ```
