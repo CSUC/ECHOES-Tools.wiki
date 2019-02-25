@@ -10,8 +10,8 @@ The following image show used components and their relations:
 ## ECHOES-Tools
 
 * [Analyse](../wiki/Analyse)
-* [Transformation](../wiki/Recollect)
-* [Publish](../wiki/Sparql-Loader)
+* [Transformation](../wiki/Transformation)
+* [Publish](../wiki/Publish)
 
 ## Database
 
