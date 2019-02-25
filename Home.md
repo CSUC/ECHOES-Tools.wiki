@@ -4,7 +4,7 @@ ECHOES-Tools are Java Tools that allow to generate EDM compliant items from diff
 
 The following image show used components and their relations:
 
-![Schema](https://github.com/CSUC/ECHOES-Tools/blob/ad0c0bacba6a0e861dfc8e8365f8e9e3a894ba4d/background-information/schema.png)
+![Schema](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/schema.png)
 
 
 ## ECHOES-Tools
