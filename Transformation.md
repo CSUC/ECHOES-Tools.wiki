@@ -81,6 +81,7 @@ public void ListRecords(String metadataPrefix, String from, String until, String
 # Command line
 ```
 Usage: 
+ {edmType | provider | rights | language | dataProvider ... }                                                 : {edmType | provider | rights | language | dataProvider ... } (default: {})
  --format [RDFXML | NTRIPLES | TURTLE | JSONLD | RDFJSON | NQ | NQUADS | TRIG | RDFTHRIFT | TRIX | CSV | TSV] : format out (default: RDFXML)
  --getRecord                                                                                                  : This verb is used to retrieve an individual metadata record from a repository (default: false)
  --hdfs                                                                                                       : hdfs (default: false)
