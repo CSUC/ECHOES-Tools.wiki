@@ -50,10 +50,12 @@ factory.execute(new URL("https://webservices.picturae.com/a2a/20a181d4-c896-489f
 factory.XML(System.out);
 ```
 
-## Example
-### Input
+## Examples
+### Example 1
+Using an A2A file as input and generating XML file as output.
+
 <details>
- <summary>input</summary>
+ <summary>Input</summary>
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -79,9 +81,10 @@ factory.XML(System.out);
           <a2a:Person pid="Person:160e975a-808d-6246-6eb3-9d19358f4e47">
             <a2a:PersonName>
               <a2a:PersonNameFirstName>Reynier</a2a:PersonNameFirstName>
-              <a2a:PersonNamePrefixLastName>van</a2a:PersonNamePrefixLastName>
+              <a2a:PersonNamePrefixLastName>varesultn</a2a:PersonNamePrefixLastName>
               <a2a:PersonNameLastName>Geer</a2a:PersonNameLastName>
-            </a2a:PersonName>
+            </a2a:PersonName>https://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=ListRecords&metadataPrefix=a2a
+
             <a2a:Gender>Onbekend</a2a:Gender>
             <a2a:BirthDate>
               <a2a:Year>1767</a2a:Year>
@@ -99,7 +102,8 @@ factory.XML(System.out);
           </a2a:Person>
           <a2a:Event eid="Event1">
             <a2a:EventType>Doop</a2a:EventType>
-            <a2a:EventDate>
+            <a2a:EventDate>https://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=ListRecords&metadataPrefix=a2a
+
               <a2a:Year>1767</a2a:Year>
               <a2a:Month>8</a2a:Month>
               <a2a:Day>23</a2a:Day>
@@ -169,10 +173,8 @@ factory.XML(System.out);
 ```
 </details>
 
-### Result
-
 <details>
- <summary>result</summary>
+ <summary>Result</summary>
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -182,7 +184,8 @@ factory.XML(System.out);
         <node name="SourceReference" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference"/>
         <node name="PersonNameLastName" count="348" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName"/>
         <node name="ListRecords" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']"/>
-        <node name="Month" count="9" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month"/>
+        <node name="Month" count="9" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2https://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=ListRecords&metadataPrefix=a2a
+a:A2A/a2a:Person/a2a:BirthDate/a2a:Month"/>
         <node name="Folio" count="14" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio"/>
         <node name="PersonNamePatronym" count="101" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePatronym"/>
         <node name="EventDate" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate"/>
@@ -243,7 +246,8 @@ factory.XML(System.out);
         <node name="SourceIndexDate" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate"/>
         <node name="@Key" count="1" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"/>
         <node name="RelationType" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType"/>
-        <node name="UriViewer" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer"/>
+        <node name="UriViewer" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[nahttps://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=ListRecords&metadataPrefix=a2a
+me()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer"/>
         <node name="request" count="1" path="/*[name()='OAI-PMH']/*[name()='request']"/>
         <node name="Gender" count="473" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender"/>
         <node name="Event" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event"/>
@@ -262,6 +266,19 @@ factory.XML(System.out);
 </result>
 ```
 </details>
+
+### Example 2
+Using an OAI set as input and generating JSON file as output.
+
+<details>
+ <summary>Input</summary>
+https://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=ListRecords&metadataPrefix=a2a
+</details>
+
+<details>
+ <summary>Result</summary>
+</details>
+
 
 ## Command line
 ```
