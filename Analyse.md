@@ -24,10 +24,11 @@ Define kind of input type to analyze:
 * file: an uploaded file
 
 ### Method
-* sax
-* dom4j
-* dom
-* xslt
+Define the methodology for processing XML files
+* SAX: Simple API for XML
+* DOM4J: XML Document Object Model based on Java Collections Framework
+* DOM: Document Object Model
+* XSLT: Extensible Stylesheet Language Transformations
 
 ### Format
 Define result format file
