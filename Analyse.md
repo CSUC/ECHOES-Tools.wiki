@@ -52,7 +52,7 @@ factory.XML(System.out);
 
 ## Examples
 ### Example 1
-Using an A2A file as input and generating XML file as output.
+Using an A2A file as input and generating XML result file.
 
 <details>
  <summary>Input</summary>
@@ -268,7 +268,7 @@ me()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriVie
 </details>
 
 ### Example 2
-Using an OAI set as input and generating JSON file as output.
+Using an OAI set as input and generating JSON result file.
 
 <details>
  <summary>Input</summary>
@@ -277,6 +277,2256 @@ https://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=L
 
 <details>
  <summary>Result</summary>
+
+```xml
+{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}{
+  "node_result" : {
+    "node" : [ {
+      "name" : "a2a:OrderSequenceNumber",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:OrderSequenceNumber/text()"
+    }, {
+      "name" : "resumptionToken",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/text()"
+    }, {
+      "name" : "a2a:SourceReference",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/text()"
+    }, {
+      "name" : "metadata",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/text()"
+    }, {
+      "name" : "a2a:To",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:To/text()"
+    }, {
+      "name" : "a2a:Source",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:InstitutionName",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:InstitutionName/text()"
+    }, {
+      "name" : "a2a:EventType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventType/text()"
+    }, {
+      "name" : "a2a:Residence",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/text()"
+    }, {
+      "name" : "a2a:UriViewer",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriViewer/text()"
+    }, {
+      "name" : "a2a:PersonNamePrefixLastName",
+      "count" : 23677,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Place/text()"
+    }, {
+      "name" : "a2a:A2A",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/text()"
+    }, {
+      "name" : "@metadataPrefix",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@metadataPrefix"
+    }, {
+      "name" : "@eid",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/@eid"
+    }, {
+      "name" : "a2a:SourceDigitalOriginal",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDigitalOriginal/text()"
+    }, {
+      "name" : "a2a:PersonNameFirstName",
+      "count" : 67920,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameFirstName/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:EventDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/text()"
+    }, {
+      "name" : "a2a:RelationType",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:RelationType/text()"
+    }, {
+      "name" : "a2a:Scan",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/text()"
+    }, {
+      "name" : "a2a:SourcePlace",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourcePlace/text()"
+    }, {
+      "name" : "a2a:Folio",
+      "count" : 12,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Folio/text()"
+    }, {
+      "name" : "a2a:PersonName",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/text()"
+    }, {
+      "name" : "identifier",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='identifier']/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 67839,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:SourceAvailableScans",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/text()"
+    }, {
+      "name" : "@verb",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@verb"
+    }, {
+      "name" : "a2a:RegistryNumber",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:RegistryNumber/text()"
+    }, {
+      "name" : "a2a:Year",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Year/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 56836,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Residence/a2a:Place/text()"
+    }, {
+      "name" : "a2a:PersonKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:PersonKeyRef/text()"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:RecordGUID",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:RecordGUID/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 60397,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Month/text()"
+    }, {
+      "name" : "datestamp",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/*[name()='datestamp']/text()"
+    }, {
+      "name" : "@Version",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/@Version"
+    }, {
+      "name" : "a2a:SourceRemark",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/text()"
+    }, {
+      "name" : "request",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/text()"
+    }, {
+      "name" : "a2a:Uri",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:Uri/text()"
+    }, {
+      "name" : "a2a:SourceLastChangeDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceLastChangeDate/text()"
+    }, {
+      "name" : "a2a:Person",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/text()"
+    }, {
+      "name" : "a2a:Place",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/a2a:Place/text()"
+    }, {
+      "name" : "a2a:Archive",
+      "count" : 1,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Archive/text()"
+    }, {
+      "name" : "@completeListSize",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@completeListSize"
+    }, {
+      "name" : "a2a:Event",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/text()"
+    }, {
+      "name" : "a2a:BirthPlace",
+      "count" : 67889,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthPlace/text()"
+    }, {
+      "name" : "a2a:PersonRemark",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Month/text()"
+    }, {
+      "name" : "@pid",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/@pid"
+    }, {
+      "name" : "record",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/text()"
+    }, {
+      "name" : "header",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']/text()"
+    }, {
+      "name" : "a2a:PersonNameLastName",
+      "count" : 67923,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNameLastName/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark/@Key"
+    }, {
+      "name" : "a2a:Profession",
+      "count" : 20268,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Profession/text()"
+    }, {
+      "name" : "a2a:SourceIndexDate",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/text()"
+    }, {
+      "name" : "a2a:UriPreview",
+      "count" : 11385,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview/text()"
+    }, {
+      "name" : "a2a:Collection",
+      "count" : 11386,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Collection/text()"
+    }, {
+      "name" : "responseDate",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='responseDate']/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 60147,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:EventKeyRef",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/a2a:EventKeyRef/text()"
+    }, {
+      "name" : "a2a:SourceType",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceType/text()"
+    }, {
+      "name" : "ListRecords",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/text()"
+    }, {
+      "name" : "@cursor",
+      "count" : 114,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='resumptionToken']/@cursor"
+    }, {
+      "name" : "a2a:From",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceIndexDate/a2a:From/text()"
+    }, {
+      "name" : "a2a:Book",
+      "count" : 11400,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceReference/a2a:Book/text()"
+    }, {
+      "name" : "a2a:Month",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Month/text()"
+    }, {
+      "name" : "a2a:Gender",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:Gender/text()"
+    }, {
+      "name" : "a2a:BirthDate",
+      "count" : 67842,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:BirthDate/text()"
+    }, {
+      "name" : "@Key",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/@Key"
+    }, {
+      "name" : "@resumptionToken",
+      "count" : 113,
+      "path" : "/*[name()='OAI-PMH']/*[name()='request']/@resumptionToken"
+    }, {
+      "name" : "a2a:Value",
+      "count" : 56849,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonRemark/a2a:Value/text()"
+    }, {
+      "name" : "a2a:Day",
+      "count" : 9,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/a2a:Day/text()"
+    }, {
+      "name" : "a2a:SourceDate",
+      "count" : 11,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceDate/text()"
+    }, {
+      "name" : "a2a:RelationEP",
+      "count" : 67925,
+      "path" : "/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:RelationEP/text()"
+    } ]
+  },
+  "namespace_result" : {
+    "namespaces" : [ {
+      "node_result" : "http://Mindbus.nl/A2A",
+      "prefix" : "a2a"
+    }, {
+      "node_result" : "http://www.openarchives.org/OAI/2.0/",
+      "prefix" : "ns1"
+    } ]
+  }
+}
 </details>
 
 
