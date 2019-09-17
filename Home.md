@@ -7,10 +7,12 @@ The following image show used components and their relations:
 ![Schema](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/schema.png)
 
 
-## ECHOES-Tools
+## ECHOES-Tools Modules
 
 * [Analyse](../wiki/Analyse)
 * [Transformation](../wiki/Transformation)
+* [Quality Assurance] (../wiki/Quality-Assurance)
+* Enrichment
 * [Publish](../wiki/Publish)
 
 ## Database
