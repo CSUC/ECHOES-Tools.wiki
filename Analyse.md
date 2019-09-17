@@ -1,7 +1,7 @@
 This module analyzes the content of a source via OAI-PMH, URL or FILE through different methodologies for processing XML: SAX, DOM4J, DOM or XSLT
 
 * [Maven Dependencies](#mavendependencies)
-* [Type](#type)
+* [Settings](#Settings)
 * [Example](#example)
 * [Command line](#command-line)
 
@@ -15,16 +15,26 @@ This module analyzes the content of a source via OAI-PMH, URL or FILE through di
    <version>${VERSION}</version>
 </dependency>
 ```
-## Type
-* oai
-* url
-* file
+## Module settings
 
-## Method
+### Type
+Define kind of input type to analyze:
+* oai: an OAI-PMH set
+* url: specific adress
+* file: an uploaded file
+
+### Method
 * sax
 * dom4j
 * dom
 * xslt
+
+### Format
+Define result format file
+* XML
+* JSON
+
+### Usage examples
 
 ```java
 Parser factory = FactoryParser.createFactory(Type(Method()));
@@ -32,7 +42,7 @@ factory.execute(URL);
 factory.execute(fileOrFolder);
 
 factory.XML(OutputStream)
-factory.JOSN(OutputStream)
+factory.JSON(OutputStream)
 ```
 ```java
 Parser factory = FactoryParser.createFactory(new ParserURL(new Dom4j()));
