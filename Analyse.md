@@ -26,7 +26,6 @@ Define kind of input type to analyze:
 ### Method
 Define the methodology for processing XML files
 * SAX: Simple API for XML
-* DOM4J: XML Document Object Model based on Java Collections Framework
 * DOM: Document Object Model
 * XSLT: Extensible Stylesheet Language Transformations
 
