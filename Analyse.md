@@ -19,9 +19,9 @@ This module analyzes the content of a source via OAI-PMH, URL or FILE through di
 
 ### Type
 Define kind of input type to analyze:
-* oai: an OAI-PMH set
-* url: specific adress
-* file: an uploaded file
+* OAI: an OAI-PMH set
+* URL: specific adress
+* File: an uploaded file
 
 ### Method
 Define the methodology for processing XML files
@@ -35,7 +35,7 @@ Define result format file
 * XML
 * JSON
 
-### Usage examples
+### Methods usage examples
 
 ```java
 Parser factory = FactoryParser.createFactory(Type(Method()));
