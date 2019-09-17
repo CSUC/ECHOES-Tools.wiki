@@ -11,7 +11,7 @@ The following image show used components and their relations:
 
 * [Analyse](../wiki/Analyse)
 * [Transformation](../wiki/Transformation)
-* [Quality Assurance] (../wiki/Quality-Assurance)
+* [Quality Assurance](../wiki/Quality-Assurance)
 * Enrichment
 * [Publish](../wiki/Publish)
 
