@@ -2,7 +2,7 @@ This module analyzes the content of a source via OAI-PMH, URL or FILE through di
 
 * [Maven Dependencies](#mavendependencies)
 * [Settings](#Settings)
-* [Example](#example)
+* [Examples](#Examples)
 * [Command line](#command-line)
 
     
@@ -203,7 +203,7 @@ a:A2A/a2a:Person/a2a:BirthDate/a2a:Month"/>
         <node name="A2A" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A"/>
         <node name="header" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='header']"/>
         <node name="@verb" count="1" path="/*[name()='OAI-PMH']/*[name()='request']/@verb"/>
-        <node name="SourceRemark" count="100" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark"/>
+        <node name="SourceRemark" count="100" path="/*[name()='OAI-PMH']/*[nOutputOutputame()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceRemark"/>
         <node name="UriPreview" count="90" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Source/a2a:SourceAvailableScans/a2a:Scan/a2a:UriPreview"/>
         <node name="PersonNamePrefixLastName" count="123" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Person/a2a:PersonName/a2a:PersonNamePrefixLastName"/>
         <node name="ReligionLiteral" count="4" path="/*[name()='OAI-PMH']/*[name()='ListRecords']/*[name()='record']/*[name()='metadata']/a2a:A2A/a2a:Event/a2a:EventReligion/a2a:ReligionLiteral"/>
