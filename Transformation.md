@@ -2,6 +2,8 @@ This module downloads and transforms structured metadata via OAI-PMH to EDM acco
 
 
 * [Maven Dependencies](#mavendependencies)
+* [Settings](#settings)
+* [Examples](#examples)
 * [Command line](#command-line)
     
 ## Maven Dependencies
@@ -12,6 +14,56 @@ This module downloads and transforms structured metadata via OAI-PMH to EDM acco
    <version>${VERSION}</version>
 </dependency>
 ```
+
+## Module settings
+
+### Type
+Define kind of input type to analyze:
+* OAI: an OAI-PMH set
+* URL: specific adress
+* File: an uploaded file
+
+### Schema
+Define metadata schema used in input:
+* A2A: Archive 2 All is a schema for historical records concerning persons
+* DC: Dublin Core  is a standard used for describe digital resources
+* EAD: Encoded Archival Description is a standard for encoding decriptive information regarding archival records
+* Memorix: Custsom metadata schema
+
+### Format
+Define result format file
+* RDFXML
+* NTRIPLES
+* TURTLE
+* JSONLD
+* JSONRDF
+* NQ
+* NQUADS
+* TRIG
+* RDFTHRIFT
+* TRIX
+
+If you want to test result file on Quality Assurance module you will need to choose RDFXML.
+
+### EDM Type
+Define kind of records content
+* Text
+* Image
+* Audio
+* 3D
+
+### Provider
+Identify the metadata provider.
+
+### Properties
+Additional metadata to include in all records found in input:
+* Data provider
+* Language
+* Rights
+
+# Examples
+
+## Example 1
 
 
 # Command line
