@@ -61,6 +61,8 @@ Additional metadata to include in all records found in input:
 * Language
 * Rights
 
+If you want to test result file on Quality Assurance module you will need to fill all this optional properties.
+
 # Examples
 
 ## Example 1
