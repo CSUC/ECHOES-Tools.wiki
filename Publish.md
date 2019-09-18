@@ -1,5 +1,18 @@
 Allows to ingest the EDM data into [database](../wiki/Blazegraph).
 
+# Maven Dependencies
+```xml
+<dependency>
+   <groupId>org.csuc</groupId>
+   <artifactId>publish</artifactId>
+   <version>${VERSION}</version>
+</dependency>
+```
+
+## Module settings
+Need to define a RDFXML file containing EDM records from Quality Assurance module.
+
+
 # Command line
 ```
 Usage: 
