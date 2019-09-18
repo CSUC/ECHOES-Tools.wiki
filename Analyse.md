@@ -1,12 +1,5 @@
 This module analyzes the content of a source via OAI-PMH, URL or FILE through different methodologies for processing XML: SAX, DOM4J, DOM or XSLT
 
-* [Maven Dependencies](#mavendependencies)
-* [Settings](#Settings)
-* [Examples](#Examples)
-* [Command line](#command-line)
-
-    
-
 ## Maven Dependencies
 ```xml
 <dependency>
