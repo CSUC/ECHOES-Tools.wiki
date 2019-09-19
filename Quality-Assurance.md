@@ -419,3 +419,14 @@ Example:
 java -jar Quality-0.0.1.jar --type file -i ff5ba553-7e9f-41e8-adf8-c727ec5c6f70/0a12aa3f-7523-4d72-b287-8560396761f9.rdf -f json -q quality.conf
 ```
 ### GUI
+![Quality](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/qa1.png)
+Screen1: Send new job to Quality Assurance 
+
+![Quality](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/qa2.png)
+Screen2: Jobs list
+
+![Quality](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/qa3.png)
+Screen3: Finished job details
+
+![Quality](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/qa4.png)
+Screen4: Results page
