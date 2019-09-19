@@ -2523,8 +2523,9 @@ https://webservices.picturae.com/a2a/6dd9fae8-767e-4c47-9c08-b931e2511472?verb=L
 ```
 </details>
 
+## Usage
 
-## Command line
+### Command line
 ```
 Usage: 
  --hdfs                                   : hdfs (default: false)
@@ -2537,3 +2538,13 @@ Usage:
  -o (--out) PATH                          : out
  -t (--type) [oai | url | file]           : choice type
 ```
+
+### GUI
+![Screen1](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/analyse1.png)
+Screen1: Jobs list
+
+![Screen2](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/analyse2.png)
+Screen2: New job form
+
+![Screen3](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/analyse3.png)
+Screen: Result page
