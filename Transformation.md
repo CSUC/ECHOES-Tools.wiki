@@ -26,16 +26,16 @@ Define metadata schema used in input:
 
 ### Format
 Define result format file
-* RDFXML
-* NTRIPLES
-* TURTLE
-* JSONLD
-* JSONRDF
+* [RDFXML](https://www.w3schools.com/xml/xml_rdf.asp)
+* [NTRIPLES](https://www.w3.org/TR/n-triples/)
+* [TURTLE](https://www.w3.org/TR/turtle/)
+* [JSONLD](https://json-ld.org/)
+* [JSONRDF](https://www.w3.org/wiki/JSON+RDF)
 * NQ
-* NQUADS
-* TRIG
-* RDFTHRIFT
-* TRIX
+* [NQUADS](https://www.w3.org/TR/n-quads/)
+* [TRIG](https://www.w3.org/TR/trig/)
+* [RDFTHRIFT](https://afs.github.io/rdf-thrift/rdf-binary-thrift.html)
+* [TRIX](https://www.aerion-tech.com/cart3dv-docs/TRIX_File_Format.html)
 
 If you want to test result file on Quality Assurance module you will need to choose RDFXML.
 
