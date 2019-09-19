@@ -175,7 +175,9 @@ Using an A2A file containing 1 record and generating and RDFXML result file.
 
 </details>
 
-# Command line
+## Usage
+
+### Command line
 ```
 Usage: 
  {edmType | provider | rights | language | dataProvider}                                          : Example: { edmType=IMAGE,language=ca ... } (default: {})
@@ -191,3 +193,14 @@ Usage:
  -t (--type) [oai | url | file]                                                                   : choice type
  -th (--threads) <int>                                                                            : threads (default: 1)
 ```
+### GUI
+
+![Screen1](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/transformation1.png)
+Screen 1: Jobs list
+
+![Screen2](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/transformation2.png)
+Screen 2: New job form
+
+![Screen3](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/transformation3.png)
+Screen 3: Job detail
+
