@@ -397,10 +397,10 @@ EDM transformed job to RDFXML file.
 <details>
  <summary>Results</summary>
 
-```xml
-If any error is found an excel file will be generated. 
-Else the job will be available to download.
-```
+If any error is found an excel file will be generated.  Click [here](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/QA_report.xlx) to see an example. 
+
+Else the job will be available to publish on data lake.
+
 </details>
 
 ## Usage
