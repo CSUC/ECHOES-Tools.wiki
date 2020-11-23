@@ -13,7 +13,7 @@ This module downloads and transforms structured metadata via OAI-PMH to EDM acco
 
 ### Type
 Define kind of input type to analyze:
-* OAI: an OAI-PMH set
+* OAI: complete OAI-PMH set adress (https://example.com/oai?verb=ListRecords&metadataPrefix=a2a&set=set_name​)
 * URL: specific adress
 * File: an uploaded file
 
