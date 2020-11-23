@@ -52,7 +52,7 @@ Identify the metadata provider.
 ### Properties
 Additional metadata to include in all records found in input:
 * Data provider
-* Language
+* Language: use ISO_63 code
 * Rights
 
 If you want to test result file on Quality Assurance module you will need to fill all this optional properties.
