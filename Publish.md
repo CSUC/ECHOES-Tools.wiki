@@ -10,7 +10,14 @@ Allows to ingest the EDM data into [database](../wiki/Blazegraph).
 ```
 
 ## Module settings
-Need to define a RDFXML file containing EDM records from Quality Assurance module.
+* SPARQL ENDPOINT: Ednpoint URL
+* Data: a valid job from Quality Assurance module
+* Content-Type: job content type
+* Context-URI: Virtual graph name
+* Replace data: Select this option if you want to replace data from data lake if it's found
+
+![Screen1](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/quality2.png)
+Screen 1: Jobs publish
 
 
 # Command line
