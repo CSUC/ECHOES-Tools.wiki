@@ -15,15 +15,14 @@ This module downloads and transforms structured metadata via OAI-PMH to EDM acco
 Define kind of input type to analyze:
 * OAI: complete OAI-PMH set adress (https://example.com/oai?verb=ListRecords&metadataPrefix=a2a&set=set_name​). OAI settings accepted:​
 * * set
-** set​
-** verb: getRecord and ListRecord (ListMetadataFormats, ListSets,ListIdentifiers)
-** identifier​
-** metadataPrefix​
-** from​
-** until​
-** ressumtionToke
-* URL: specific adress
-* File: an uploaded file
+* * verb: getRecord and ListRecord (ListMetadataFormats, ListSets,ListIdentifiers)
+* * identifier​
+* * metadataPrefix​
+* * from​
+* * until​
+* * ressumtionToke
+* * URL: specific adress
+* * File: an uploaded file
 
 ### Schema
 Define metadata schema used in input:
