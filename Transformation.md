@@ -13,7 +13,14 @@ This module downloads and transforms structured metadata via OAI-PMH to EDM acco
 
 ### Type
 Define kind of input type to analyze:
-* OAI: complete OAI-PMH set adress (https://example.com/oai?verb=ListRecords&metadataPrefix=a2a&set=set_name​)
+* OAI: complete OAI-PMH set adress (https://example.com/oai?verb=ListRecords&metadataPrefix=a2a&set=set_name​). OAI settings accepted:​
+** set​
+** verb: getRecord and ListRecord (ListMetadataFormats, ListSets,ListIdentifiers)
+** identifier​
+** metadataPrefix​
+** from​
+** until​
+** ressumtionToke
 * URL: specific adress
 * File: an uploaded file
 
@@ -47,11 +54,11 @@ Define kind of records content
 * 3D
 
 ### Provider
-Identify the metadata provider.
+Identify the metadata provider of the object (i.e. the organisation providing data).
 
 ### Properties
 Additional metadata to include in all records found in input:
-* Data provider
+* Data provider: the name or identifier of the data provider of the object (i.e. the organisation providing data to an aggregator)
 * Language: use ISO_63 code
 * Rights
 
