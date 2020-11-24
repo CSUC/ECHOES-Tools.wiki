@@ -14,10 +14,10 @@ Allows to ingest the EDM data into [database](../wiki/Blazegraph).
 * Data: a valid job from Quality Assurance module
 * Content-Type: job content type
 * Context-URI: Virtual graph name
-* Replace data: Select this option if you want to replace data from data lake if it's found
+* Replace data: Select this option if you want to replace data from data lake node  using source information. If it's not checked current node will be updated.
 
 ![Screen1](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/quality2.png)
-Screen 1: Jobs publish
+Screen 1: Jobs publish screen
 
 
 # Command line
