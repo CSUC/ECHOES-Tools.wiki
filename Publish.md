@@ -21,19 +21,21 @@ Screen 1: Jobs publish
 
 
 # Command line
+
 ```
 Usage: 
- --content-type [RDFXML | NTRIPLES | TURTLE | JSONLD | RDFJSON | NQ | NQUADS | TRIG | RDFTHRIFT | TRIX] : content type (default: RDFXML)
- --context-uri VAL                                                                                      : virtual graph
- --datastore                                                                                            : datastore (default: false)
- --datastore-host VAL                                                                                   : host (default: localhost)
- --datastore-name VAL                                                                                   : database name (default: quality)
- --datastore-port N                                                                                     : port (default: 27017)
- --deleteFiles (--deleteFiles)                                                                          : delete files (default: false)
- --hostname VAL                                                                                         : hostname (default: localhost:9999)
- --quality-id VAL                                                                                       : quality identifier
- -c (--charset) [UTF-8, ISO_8859_1, US_ASCII, UTF_16, UTF_16BE, UTF_16LE]                               : charset out (default: UTF-8)
- -i (--input) PATH                                                                                      : file or folder input
- -n (--namespace) VAL                                                                                   : namespace (default: kb)
- -t (--threads) N                                                                                       : threads (default: 1)
+ --content-type [RDFXML | NTRIPLES | TURTLE | JSONLD | RDFJSON | NQ | NQUADS | TRIG | RDFTHRIFT | TRIX]  : content type (default: RDFXML)
+ --context-uri VAL                                                                                       : virtual graph
+ --datastore                                                                                             : datastore (default: false)
+ --datastore-host VAL                                                                                    : host (default: localhost)
+ --datastore-name VAL                                                                                    : database name (default: quality)
+ --datastore-port N                                                                                      : port (default: 27017)
+ --deleteFiles (--deleteFiles)                                                                           : delete files (default: false)
+ --hostname VAL                                                                                          : hostname (default: localhost:9999)
+ --quality-id VAL                                                                                        : quality identifier
+ --replace-data                                                                                          : replace data (default: true)
+ -c (--charset) [UTF-8 | ISO_8859_1 | US_ASCII | UTF_16 | UTF_16BE | UTF_16LE]                                : charset out (default: UTF-8)
+ -i (--input) PATH                                                                                       : file or folder input
+ -n (--namespace) VAL                                                                                    : namespace (default: kb)
+ -t (--threads) N   
 ```
