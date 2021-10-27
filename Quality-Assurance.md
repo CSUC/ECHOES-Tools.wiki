@@ -1,4 +1,4 @@
-This module allow to review input data quality thow tree steps process.
+This module allows users to review input data quality thorw three step process.
 
 ![Quality](https://github.com/CSUC/ECHOES-Tools/blob/master/background-information/QualityAssurace.png)
 
